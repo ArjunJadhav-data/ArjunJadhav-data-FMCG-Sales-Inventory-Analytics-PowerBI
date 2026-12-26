@@ -1,890 +1,417 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <head>
-    <title>Arjun Jadhav|Data Analyst</title>
 
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>📊</text></svg>">
+<!-- ================= ANIMATED HEADER ================= -->
 
-    <script>
-      const titles = [
-        "Arjun Jadhav |Data Analyst",
-        "Arjun Jadhav |Cloud Analyst",
-        "Arjun Jadhav |BI Insights"
-      ];
-      
-      let i = 0;
-      // Change title every 3 seconds
-      setInterval(() => {
-        document.title = titles[i];
-        i = (i + 1) % titles.length;
-      }, 3000);
+<div align="center">
 
-      // Extra "Catchy" feature: Change title when user leaves the tab
-      window.addEventListener("blur", () => {
-        document.title = "📉 Don't miss the insights!";
-      });
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101828,50:087F8C,100:00BFA6&height=200&section=header&text=FMCG%20ANALYTICS&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=ERP%20%7C%20Python%20%7C%20MySQL%20%7C%20Power%20BI&descAlignY=60&animation=fadeIn" width="100%"/>
 
-      // Restore rotating titles when user returns
-      window.addEventListener("focus", () => {
-        document.title = titles[i];
-      });
-    </script>
-</head>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00BFA6&center=true&vCenter=true&width=750&lines=FMCG+Sales+Analytics;ERP+Data+Processing+%26+Automation;Python+%7C+Pandas+%7C+NumPy;MySQL+Database+Management;Power+BI+Business+Intelligence" />
 
-  <!-- Page Loader -->
-  <div class="loader" id="loader">
-    <div class="loader-inner">
-      <div class="loader-ring"></div>
-      <span class="loader-text">AJ</span>
-    </div>
-  </div>
+<br/>
 
-  <!-- Cursor -->
-  <div class="cursor-dot" id="cursorDot"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
-
-  <!-- Header -->
-  <header id="header">
-    <div class="container">
-      <nav class="navbar">
-        <a href="#home" class="logo">ARJUN<span>JADHAV</span></a>
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#home" class="nav-link">Home</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#experience" class="nav-link">Experience</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-          <li>
-            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-              <i class="fas fa-moon" id="themeIcon"></i>
-            </button>
-          </li>
-        </ul>
-        <button class="hamburger" id="hamburger" aria-label="Menu">
-          <span></span><span></span><span></span>
-        </button>
-      </nav>
-    </div>
-  </header>
-
-  <!-- Resume Modal-->
-
-   <div class="modal" id="resumeModal">
-    <div class="modal-overlay" id="modalOverlay"></div>
-    <div class="modal-content">
-      <button class="modal-close" id="closeResumeModal"><i class="fas fa-times"></i></button>
-      <div class="resume-preview">
- 
-        <!-- HEADER -->
-        <div class="resume-header">
-          <h2>Jadhav Arjun</h2>
-          <p class="resume-role">DATA ANALYST | BUSINESS ANALYST | JUNIOR DATA ENGINEER</p>
-          <div class="resume-contact-row">
-            <span><i class="fas fa-envelope"></i> jadhavarjun9545@gmail.com</span>
-            <span><i class="fas fa-phone"></i> +91 7499487089</span>
-            <span><i class="fas fa-map-marker-alt"></i> mumbai / Pune 411046</span>
-            <span><i class="fab fa-github"></i> <a href="https://github.com/ArjunJadhav-data" target="_blank">Arjun Jadhav</a></span>
-            <span><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/jadhavarjun21/" target="_blank">Arjun-Jadhav</a></span>
-          </div>
-        </div>
- 
-        <div class="resume-body">
- 
-          <!-- SUMMARY -->
-          <div class="resume-section">
-            <h3><span class="rs-icon"><i class="fas fa-user"></i></span>Professional Summary</h3>
-            <p>Detail-oriented Data Analyst with hands-on experience in SQL, Python (Pandas, NumPy), and data visualization tools like Power BI and Tableau. Skilled in data cleaning, transformation, and building interactive dashboards to generate actionable business insights. Experienced in working with large datasets, MIS reporting, and AWS services such as S3, Glue, and Athena. Strong problem-solving ability with a focus on improving business performance through data-driven decision making.
-</p>
-          </div>
- 
-          <!-- SKILLS -->
-          <div class="resume-section">
-            <h3><span class="rs-icon"><i class="fas fa-tools"></i></span>Technical Skills</h3>
-            <div class="resume-skills-grid">
-              <div class="rs-item"><strong>Power BI:</strong> DAX, Power Query, Data Modelling, Power BI Service, Dynamic Row-Level Security, Data Gateway, Incremental Refresh</div>
-              <div class="rs-item"><strong>SQL:</strong> MySQL, PostgreSQL, Joins, CTEs, Window Functions, Subqueries</div>
-              <div class="rs-item"><strong>Excel:</strong> Pivot Tables, XLOOKUP, Power Pivot, Macros, MIS Reporting</div>
-              <div class="rs-item"><strong>Python:</strong> Pandas, NumPy, Data Cleaning, Exploratory Data Analysis (EDA), Jupyter Notebook</div>
-              <div class="rs-item"><strong>Statistics:</strong> Descriptive Statistics, Outlier Detection (IQR, Z-scores), Hypothesis Testing, A/B Testing, Trend Analysis</div>
-              <div class="rs-item"><strong>Data Engineering:</strong> Databricks, Apache Spark, PySpark, Delta Lake, ETL/ELT, Data Warehousing</div>
-              <div class="rs-item"><strong>Other Tools:</strong> Tableau, Git, GitHub, VS Code</div>
-            </div>
-          </div>
- 
-         <!-- EXPERIENCE -->
-<div class="resume-section">
-  <h3><span class="rs-icon"><i class="fas fa-briefcase"></i></span>Work Experience</h3>
-
-  <div class="resume-exp-item">
-    <div class="rei-header">
-      <h4>  Data Analyst</h4>
-      <span class="rei-date">Mar 2026 – Present</span>
-    </div>
-    <p class="rei-company">PP Consumer Pvt. Ltd.</p>
-    <p>
-      Managed and analyzed business data using Excel and SQL to generate daily and monthly MIS reports. 
-      Created dashboards to track sales performance, targets, and KPIs, enabling data-driven decision making. 
-      Performed data cleaning, validation, and transformation to ensure accuracy and consistency in reporting.
-    </p>
-  </div>
-
-  <div class="resume-exp-item">
-    <div class="rei-header">
-      <h4>MIS Executive</h4>
-      <span class="rei-date">Apr 2025 – Sep 2025</span>
-    </div>
-    <p class="rei-company">Rajyog Toyota</p>
-    <p>
-      Developed and maintained MIS reports for sales and operations using advanced Excel. 
-      Analyzed large datasets to identify trends and improve reporting efficiency. 
-      Collaborated with business teams to provide actionable insights and support decision-making.
-    </p>
-  </div>
-
-  <div class="resume-exp-item">
-    <div class="rei-header">
-      <h4>Data Analyst Intern</h4>
-      <span class="rei-date">Oct 2025 – Jan 2026</span>
-    </div>
-    <p class="rei-company">ExcelR Solutions</p>
-    <p>
-      Performed data cleaning and analysis using Python (Pandas, NumPy) and SQL. 
-      Built interactive dashboards in Power BI and Tableau to visualize business insights. 
-      Worked on real-world datasets to extract meaningful patterns and support analytical reporting.
-    </p>
-  </div>
+<img src="https://img.shields.io/badge/ERP-DATA%20SOURCE-101828?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PYTHON-DATA%20PROCESSING-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/MYSQL-DATABASE-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/POWER%20BI-DASHBOARD-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
 </div>
- 
-        <div class="resume-section">
-            <h3><span class="rs-icon"><i class="fas fa-rocket"></i></span>Projects</h3>
 
-            <p class="resume-projects-subtitle"><i class="fas fa-database"></i> Data Engineering</p>
+---
 
-            <div class="resume-exp-item">
-              <div class="rei-header">
-                <h4>AWS ETL Data Pipeline</h4>
-                <a href="" target="_blank" class="rei-gh"><i class="fab fa-github"></i> GitHub</a>
-              </div>
-              <p>Designed and built an end-to-end ETL pipeline to ingest, transform, and load raw data into Amazon Redshift. Used Glue for automated schema crawling, Athena for validation, and orchestrated the workflow with Step Functions.<br>
-              <strong>Stack:</strong> Python, AWS S3, Glue, Redshift, Athena, Step Functions</p>
-            </div>
+## ◈ PROJECT OVERVIEW
 
-            <p class="resume-projects-subtitle"><i class="fas fa-chart-line"></i> Data Analytics</p>
+An end-to-end **FMCG Sales & Inventory Analytics Solution** developed using ERP data, Python, MySQL and Microsoft Power BI.
 
-            <div class="resume-exp-item">
-              <div class="rei-header">
-                <h4>FMCG Sales &amp; Inventory Analytics</h4>
-                <a href="https://github.com/ArjunJadhav-data/ArjunJadhav-data-FMCG-Sales-Inventory-Analytics-PowerBI" target="_blank" class="rei-gh"><i class="fab fa-github"></i> GitHub</a>
-              </div>
-              <p>Built an end-to-end solution that cleans ERP data with Python, stores it in MySQL, and reports it in Power BI. Developed DAX KPIs and dashboards for sales, product projections, out-of-stock value, pending orders, and dispatch.<br>
-              <strong>Stack:</strong> Python, Pandas, NumPy, MySQL, Power BI, Power Query, DAX</p>
-            </div>
+The project focuses on transforming raw business data into structured, analysis-ready information through data extraction, cleaning, processing, database management and interactive dashboard development.
 
-            <div class="resume-exp-item">
-              <div class="rei-header">
-                <h4>Superstore Sales Analysis Dashboard</h4>
-                <a href="https://github.com/ArjunJadhav-data/Superstore-Dashboad-dataset" target="_blank" class="rei-gh"><i class="fab fa-github"></i> GitHub</a>
-              </div>
-              <p>Analyzed 50,000+ records using SQL CTEs and window functions to identify top revenue drivers (65% of sales). Built interactive Tableau dashboards for regional performance and improved query efficiency via indexing.<br>
-              <strong>Stack:</strong> SQL, MySQL, Tableau</p>
-            </div>
+It provides business intelligence across sales performance, product projections, inventory monitoring, pending orders, dispatch tracking and regional performance.
 
-            <div class="resume-exp-item">
-              <div class="rei-header">
-                <h4>Zomato Restaurant Data Analysis</h4>
-                <a href="https://github.com/ArjunJadhav-data/Zomato-Restaurant-Dataset" target="_blank" class="rei-gh"><i class="fab fa-github"></i> GitHub</a>
-              </div>
-              <p>Analyzed 5,000+ restaurant records to identify pricing and rating trends. Resolved 15+ data quality issues during ETL and developed dynamic Power BI dashboards for location-based business insights.<br>
-              <strong>Stack:</strong> Excel, Power BI, Power Query</p>
-            </div>
+### ◈ PROJECT HIGHLIGHTS
 
-            <div class="resume-exp-item">
-              <div class="rei-header">
-                <h4>Maharashtra Weather Analysis (SQL)</h4>
-                <a href="https://github.com/ArjunJadhav-data/Maharashtra-Weather-Status-Analysis-Using-SQL" target="_blank" class="rei-gh"><i class="fab fa-github"></i> GitHub</a>
-              </div>
-              <p>Built a pure SQL deep-dive into Maharashtra's climate data using window functions (RANK, DENSE_RANK, ROW_NUMBER, LAG, LEAD) to rank cities, track day-over-day temperature shifts, and compute running rainfall totals. Performed data quality checks for duplicates and NULLs to derive city-wise and time-based climate insights.<br>
-              <strong>Stack:</strong> SQL, MySQL, Window Functions, Subqueries</p>
-            </div>
+<div align="center">
 
-          </div>
-          <!-- EDUCATION -->
-          <div class="resume-section">
-            <h3><span class="rs-icon"><i class="fas fa-graduation-cap"></i></span>Education</h3>
-            <!-- <div class="resume-exp-item">
-              <div class="rei-header">
-                <h4>Master of Computer Applications (MBA Pursing)</h4>
-                <span class="rei-date">2026 – 2028</span>
-              </div>
-              <p class="rei-company">Savitribai Phule Pune University</p>
-            </div> -->
-            <div class="resume-exp-item">
-              <div class="rei-header">
-                <h4>Bachelor of Computer Applications (BCA)</h4>
-                <span class="rei-date">2020 – 2023</span>
-              </div>
-              <p class="rei-company">Swami Ramanand Teerth Marathwada University</p>
-            </div>
-            <div class="resume-exp-item">
-              <div class="rei-header">
-                <h4>HSC</h4>
-                <span class="rei-date">2019 – 2020</span>
-              </div>
-              <p class="rei-company"> Maharashtra State Board of Secondary and Higher Secondary Education</p>
-            </div>
-          </div>
- 
-        </div>
-      </div>
-      <div class="modal-actions">
-        <button class="btn" id="downloadResumeBtn"><i class="fas fa-download"></i> Download PDF</button>
-        <button class="btn btn-outline" id="closeResumePreviewBtn"><i class="fas fa-times"></i> Close</button>
-      </div>
-    </div>
-  </div>
+<img src="https://img.shields.io/badge/01-ERP%20DATA%20EXTRACTION-101828?style=flat-square"/>
+<img src="https://img.shields.io/badge/02-PYTHON%20PROCESSING-3776AB?style=flat-square"/>
+<img src="https://img.shields.io/badge/03-MYSQL%20DATABASE-4479A1?style=flat-square"/>
+<img src="https://img.shields.io/badge/04-POWER%20BI%20ANALYTICS-F2C811?style=flat-square"/>
 
-  <!-- ========== HERO ========== -->
-  <section id="home" class="hero">
-    <canvas id="heroCanvas"></canvas>
-    <div class="hero-glow hero-glow-1"></div>
-    <div class="hero-glow hero-glow-2"></div>
-    <div class="container">
-      <div class="hero-inner">
-        <div class="hero-content">
-          <div class="hero-badge fade-up">
-            <span class="badge-dot"></span>
-            Available for Work
-          </div>
-          <h1 class="hero-title fade-up">
-            Data<br>
-            Analyst &<br>
-            <span class="gradient-text">Business Analyst</span>
-          </h1>
-          <p class="hero-desc fade-up">
-            Turning raw data into actionable insights that drive business decisions.
-Uncovering patterns and trends through data analysis and visualization.
-Designing clean dashboards for clear and impactful data storytelling..
-          </p>
-          <div class="hero-btns fade-up">
-            <a href="#contact" class="btn"><i class="fas fa-paper-plane"></i> Contact Me</a>
-            <button class="btn btn-outline" id="downloadCVBtn"><i class="fas fa-download"></i> Download CV</button>
-          </div>
-          <div class="hero-socials fade-up">
-            <a href="https://github.com/ArjunJadhav-data" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/jadhavarjun21/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="mailto:jadhavarjun9545@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-          </div>
-        </div>
-        <div class="hero-visual fade-up">
-          <div class="code-window">
-            <div class="cw-header">
-              <div class="cw-dot red"></div>
-              <div class="cw-dot yellow"></div>
-              <div class="cw-dot green"></div>
-              <span class="cw-title">portfolio.js</span>
-            </div>
-            <div class="cw-body">
-              <div class="cw-line"><span class="ln">1</span><span class="kw">const</span> Analyst = {</div>
-              <div class="cw-line"><span class="ln">2</span>&nbsp;&nbsp;name: <span class="str">"Arjun Jadhav"</span>,</div>
-              <div class="cw-line"><span class="ln">3</span>&nbsp;&nbsp;role: <span class="str">"Data Analyst"</span>,</div>
-              <div class="cw-line"><span class="ln">4</span>&nbsp;&nbsp;skills: [<span class="str">"Python"</span>, <span class="str">"SQL"</span>, <span class="str">"Data Visualization"</span>],</div>
-              <div class="cw-line"><span class="ln">5</span>&nbsp;&nbsp;passion: <span class="str">"Cloud + ERP"</span></div>
-              <div class="cw-line"><span class="ln">6</span>};</div>
-              <div class="cw-line"><span class="ln">7</span></div>
-              <div class="cw-line"><span class="ln">8</span><span class="cm">// Let's Build Some Interesting </span></div>
-              <div class="cw-line"><span class="ln">9</span><span class="fn">connect</span>(Analysis);<span class="cursor-blink">|</span></div>
-            </div>
-          </div>
-          <div class="hero-orb orb-1"></div>
-          <div class="hero-orb orb-2"></div>
-          <div class="hero-orb orb-3"></div>
-        </div>
-      </div>
-    </div>
-    <div class="hero-scroll-indicator">
-      <span>Scroll</span>
-      <div class="scroll-arrow"><i class="fas fa-chevron-down"></i></div>
-    </div>
-  </section>
-
-  <!-- ========== ABOUT ========== -->
-  <section id="about" class="about reveal-section">
-  <div class="container">
-    <div class="section-title">
-      <h2>About Me</h2>
-    </div>
-    <div class="about-content">
-      <div class="about-image-wrap reveal-left">
-        <div class="about-img-frame">
-          <img src="PROFILE PHOTO.png" alt="Arjun Jadhav" class="profile-img">
-          <div class="img-decoration"></div>
-        </div>
-        <div class="about-quick-stats">
-          <div class="qs-item"><span class="qs-num">1+</span><span class="qs-label">Years Exp.</span></div>
-          <div class="qs-item"><span class="qs-num">5+</span><span class="qs-label">Data Projects</span></div>
-        </div>
-      </div>
-      <div class="about-text reveal-right">
-        <h3>Mr. Arjun Jadhav</h3>
-        <div class="about-role-tags">
-          <span>Data Analyst</span>
-          <span>Cloud Data Analyst</span>
-          <span>Business Intelligence</span>
-        </div>
-        <p>A detail-oriented <strong>Data Analyst</strong> with a passion for turning raw, complex data into actionable business insights. Expert in <strong>SQL</strong>, <strong>Python (Pandas, NumPy)</strong>, and <strong>Advanced Excel</strong>, I specialize in architecting data cleaning pipelines and interactive visualizations that drive executive decision-making.</p>
-        
-        <p>Currently serving as a <strong>Data Analyst</strong> at PP Consumer Pvt. Ltd., I manage large-scale sales datasets and automate performance tracking using <strong>Power BI</strong> and <strong>Power Query</strong>. My technical toolkit extends to the cloud, where I leverage <strong>AWS (S3, Glue, Athena)</strong> to build and monitor end-to-end ETL workflows.</p>
-        
-        <p>I thrive on uncovering hidden trends and optimizing query performance to deliver measurable value. My goal is to help organizations bridge the gap between raw information and strategic growth through data storytelling.</p>
-        
-        <div class="about-cta">
-          <a href="#contact" class="btn"><i class="fas fa-paper-plane"></i> Get In Touch</a>
-          <button class="btn btn-outline" id="aboutDownloadCV"><i class="fas fa-download"></i> Download CV</button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-  <!-- ========== EXPERIENCE ========== -->
-  <section id="experience" class="experience reveal-section">
-  <div class="container">
-    <div class="section-title">
-      <h2>Experience & Education</h2>
-    </div>
-    <div class="exp-tabs">
-      <div class="tab-nav">
-        <button class="tab-btn active" data-tab="experience-tab"><i class="fas fa-chart-line"></i> Experience</button>
-        <button class="tab-btn" data-tab="education-tab"><i class="fas fa-graduation-cap"></i> Education</button>
-      </div>
-      
-      <div class="tab-pane active" id="experience-tab">
-        <div class="timeline">
-
-          <!-- Job 1: Data analyst -->
-          <div class="tl-item reveal-up">
-            <div class="tl-dot"><i class="fas fa-user-tie"></i></div>
-            <div class="tl-card">
-              <div class="tl-meta">
-                <span class="tl-date"><i class="far fa-calendar-alt"></i> Mar 2026 – Present</span>
-                <span class="tl-badge">Current</span>
-              </div>
-              <h3>Data analyst</h3>
-              <h4>PP Consumer Pvt. Ltd. — Mumbai, India</h4>
-              <p>Orchestrate automated <strong>Sales vs. Target</strong> dashboards using Power BI and advanced Excel to monitor regional performance. Streamline reporting workflows via <strong>Power Query</strong> and <strong>Pivot Tables</strong>, significantly reducing manual overhead while delivering high-impact KPI insights for executive decision-making.</p>
-              <div class="tech-stack-with-logos">
-                <div class="tech-logo-item"><img src="Logo/PowerBi.png" alt="Power BI"><span>Power BI</span></div>
-                <div class="tech-logo-item"><img src="Logo/excel.png" alt="MS-Excel"><span>MS-Excel</span></div>
-                 <div class="tech-logo-item"><img src="Logo/pandas.png" alt="Pandas"><span>Pandas</span></div>
-
-              </div>
-            </div>
-          </div>
-
-          <!-- Job 2: Data Analyst Intern -->
-          <div class="tl-item reveal-up">
-            <div class="tl-dot"><i class="fas fa-database"></i></div>
-            <div class="tl-card">
-              <div class="tl-meta">
-                <span class="tl-date"><i class="far fa-calendar-alt"></i> Oct 2025 – Jan 2026</span>
-                <span class="tl-badge">Internship</span>
-              </div>
-              <h3>Data Analyst Intern</h3>
-              <h4>ExcelR Solutions — Remote</h4>
-              <p>Transformed raw business datasets into actionable insights using <strong>SQL</strong> and <strong>Power BI</strong>. Engineered optimized SQL queries (CTEs, Window Functions, Joins) which <strong>improved query runtime by 30%</strong>. Achieved 95% data quality by building robust cleaning pipelines to handle inconsistencies and missing values.</p>
-              <div class="tech-stack-with-logos">
-                <div class="tech-logo-item"><img src="Logo/excel.png" alt="MS-Excel"><span>MS-Excel</span></div>
-                <div class="tech-logo-item"><img src="Logo/PowerBi.png" alt="Power BI"><span>Power BI</span></div>
-                <div class="tech-logo-item"><img src="Logo/MySQL.png" alt="MySQL"><span>MySQL</span></div>
-                <div class="tech-logo-item"><img src="Logo/tableau.png" alt="Tableau"><span>Tableau</span></div
-              </div>
-            </div>
-          </div>
-
-          <!-- Job 3: MIS Executive -->
-          <div class="tl-item reveal-up">
-            <div class="tl-dot"><i class="fas fa-car"></i></div>
-            <div class="tl-card">
-              <div class="tl-meta">
-                <span class="tl-date"><i class="far fa-calendar-alt"></i> Apr 2025 – Sep 2025</span>
-              </div>
-              <h3>MIS Executive</h3>
-              <h4>Rajyog Toyota — Latur, India</h4>
-              <p>Managed comprehensive MIS reporting for dealership operations, focusing on inventory turnover and sales trends. Maintained <strong>98% data accuracy</strong> across large operational datasets and utilized <strong>Advanced Excel</strong> to automate tracking of dealership-wide KPIs.</p>
-              <div class="tech-stack-with-logos">
-                <div class="tech-logo-item"><img src="Logo/excel.png" alt="MS-Excel"><span>MS-Excel</span></div>
-                <div class="tech-logo-item"><img src="Logo/powerQuery.png" alt="Validation"><span>Validation</span></div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <div class="tab-pane" id="education-tab">
-        <div class="timeline">
-          <!-- <div class="tl-item reveal-up">
-            <div class="tl-dot"><i class="fas fa-graduation-cap"></i></div>
-            <div class="tl-card">
-              <div class="tl-meta">
-                <span class="tl-date"><i class="far fa-calendar-alt"></i> 2026 – 2028</span>
-              </div>
-              <h3>Master of Computer Applications (MBA Pursing)</h3>
-              <h4>Savitribai Phule Pune University</h4>
-            </div>
-          </div> -->
-          <div class="tl-item reveal-up">
-            <div class="tl-dot"><i class="fas fa-graduation-cap"></i></div>
-            <div class="tl-card">
-              <div class="tl-meta">
-                <span class="tl-date"><i class="far fa-calendar-alt"></i> 2020 – 2023</span>
-              </div>
-              <h3>Bachelor of Computer Applications (BCA)</h3>
-              <h4>Swami Ramanand Teerth Marathwada University</h4>
-            </div>
-          </div>
-          <div class="tl-item reveal-up">
-            <div class="tl-dot"><i class="fas fa-school"></i></div>
-            <div class="tl-card">
-              <div class="tl-meta">
-                <span class="tl-date"><i class="far fa-calendar-alt"></i> 2019 – 2020</span>
-              </div>
-              <h3>HSC</h3>
-              <h4>Maharashtra State Board of Secondary and Higher Secondary Education</h4>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-  <!-- ========== PROJECTS ========== -->
-<section id="projects" class="projects reveal-section">
-  <div class="container">
-    <div class="section-title">
-      <h2>All GitHub Projects</h2>
-    </div>
-
-    <div class="proj-filter reveal-up">
-      <button class="pf-btn active" data-filter="all">All <span class="pf-count">7</span></button>
-      <button class="pf-btn" data-filter="de">Data Engineering <span class="pf-count">1</span></button>
-      <button class="pf-btn" data-filter="da">Data Analytics <span class="pf-count">6</span></button>
-    </div>
-
-    <div class="projects-grid" id="projectsGrid">
-
-      <div class="project-card reveal-up" data-category="da">
-        <div class="pc-banner" style="background: linear-gradient(45deg, #101828, #00BFA6);">
-          <i class="fas fa-boxes"></i>
-          <div class="pc-banner-glow"></div>
-        </div>
-        <div class="pc-body">
-          <div class="pc-tags">
-            <span class="pc-tag pc-tag-ml">Analytics</span>
-            <span class="pc-tag">Power BI</span>
-            <span class="pc-tag">Python</span>
-            <span class="pc-tag">ERP Data</span>
-          </div>
-          <h3>FMCG Sales &amp; Inventory Analytics</h3>
-          <p>Built an end-to-end analytics solution that takes <strong>ERP data</strong> through <strong>Python (Pandas, NumPy)</strong> cleaning and <strong>MySQL</strong> storage into interactive <strong>Power BI</strong> dashboards.</p>
-          <p>Tracks sales, product projections, out-of-stock value, pending orders and dispatch using <strong>DAX KPIs</strong>, with top-product, distributor and zone-wise views.</p>
-          <div class="tech-stack-with-logos">
-            <div class="tech-logo-item"><img src="Logo/python.png" alt="Python"><span>Python</span></div>
-            <div class="tech-logo-item"><img src="Logo/pandas.png" alt="Pandas"><span>Pandas</span></div>
-            <div class="tech-logo-item"><img src="Logo/MySQL.png" alt="MySQL"><span>MySQL</span></div>
-            <div class="tech-logo-item"><img src="Logo/PowerBi.png" alt="Power BI"><span>Power BI</span></div>
-          </div>
-          <div class="pc-links">
-            <a href="https://github.com/ArjunJadhav-data/ArjunJadhav-data-FMCG-Sales-Inventory-Analytics-PowerBI" target="_blank" class="pc-link"><i class="fab fa-github"></i> Source Code</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card reveal-up" data-category="de">
-        <div class="pc-banner pc-banner-1">
-          <i class="fas fa-database"></i>
-          <div class="pc-banner-glow"></div>
-        </div>
-        <div class="pc-body">
-          <div class="pc-tags">
-            <span class="pc-tag pc-tag-app">Data Engineering</span>
-            <span class="pc-tag">AWS</span>
-            <span class="pc-tag">ETL</span>
-            <span class="pc-tag">Cloud</span>
-          </div>
-          <h3>AWS ETL Data Pipeline</h3>
-          <p>Implemented an end-to-end <strong>ETL pipeline using AWS</strong> to process structured data. Configured <strong>IAM roles</strong>, <strong>S3 buckets</strong>, and <strong>AWS Glue Crawlers</strong> for metadata cataloging.</p>
-          <p>Queried data using <strong>AWS Athena</strong> and built real-time interactive dashboards in <strong>Power BI</strong>.</p>
-          <div class="tech-stack-with-logos">
-            <div class="tech-logo-item"><img src="Logo/python.png" alt="Python"><span>Python</span></div>
-            <div class="tech-logo-item"><img src="Logo/aws.png" alt="AWS"><span>AWS S3/Glue</span></div>
-          </div>
-          <div class="pc-links">
-            <a href="#" target="_blank" class="pc-link"><i class="fab fa-github"></i> Source Code</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card reveal-up" data-category="da">
-        <div class="pc-banner" style="background: linear-gradient(45deg, #e50914, #000000);">
-          <i class="fas fa-play-circle"></i>
-          <div class="pc-banner-glow"></div>
-        </div>
-        <div class="pc-body">
-          <div class="pc-tags">
-            <span class="pc-tag pc-tag-ml">Analytics</span>
-            <span class="pc-tag">SQL</span>
-            <span class="pc-tag">CTEs</span>
-            <span class="pc-tag">Cleaning</span>
-          </div>
-          <h3>Netflix Content Analysis</h3>
-          <p>Analyzed global library data using <strong>Advanced SQL (CTEs, Window Functions)</strong> to uncover distribution trends and regional contributions.</p>
-          <p>Performed <strong>string manipulation</strong> for keyword-based classification, segmenting content into audience suitability categories (Family/Adult).</p>
-          <div class="tech-stack-with-logos">
-            <div class="tech-logo-item"><img src="Logo/MySQL.png" alt="SQL"><span>MySQL</span></div>
-          </div>
-          <div class="pc-links">
-            <a href="#" target="_blank" class="pc-link"><i class="fab fa-github"></i> Source Code</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card reveal-up" data-category="da">
-        <div class="pc-banner" style="background: linear-gradient(45deg, #217346, #123524);">
-          <i class="fas fa-file-excel"></i>
-          <div class="pc-banner-glow"></div>
-        </div>
-        <div class="pc-body">
-          <div class="pc-tags">
-            <span class="pc-tag pc-tag-ml">Analytics</span>
-            <span class="pc-tag">Excel</span>
-            <span class="pc-tag">Power Query</span>
-            <span class="pc-tag">Modeling</span>
-          </div>
-          <h3>Interactive Sales Dashboard</h3>
-          <p>Developed an automated ETL solution using <strong>Power Query</strong> and a <strong>Star-Schema</strong> data model to track KPIs across multiple hierarchies.</p>
-          <p>Built a <strong>"one-click refresh"</strong> system with <strong>Dynamic Slicers</strong> to analyze regional profitability and logistics efficiency.</p>
-          <div class="tech-stack-with-logos">
-            <div class="tech-logo-item"><img src="Logo/excel.png" alt="Excel"><span>MS-Excel</span></div>
-            <div class="tech-logo-item"><img src="Logo/powerQuery.png" alt="Excel"><span>Power Query</span></div>
-          </div>
-          <div class="pc-links">
-            <a href="#" target="_blank" class="pc-link"><i class="fab fa-github"></i> Source Code</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card reveal-up" data-category="da">
-        <div class="pc-banner pc-banner-ml-4">
-          <i class="fas fa-chart-bar"></i>
-          <div class="pc-banner-glow"></div>
-        </div>
-        <div class="pc-body">
-          <div class="pc-tags">
-            <span class="pc-tag pc-tag-ml">Analytics</span>
-            <span class="pc-tag">Tableau</span>
-            <span class="pc-tag">SQL</span>
-          </div>
-          <h3>Superstore Sales Analysis</h3>
-          <p>Analyzed sales and profit trends using <strong>SQL joins and aggregations</strong>. Designed <strong>interactive Tableau dashboards</strong> to identify high-performing customer segments.</p>
-          <div class="tech-stack-with-logos">
-            <div class="tech-logo-item"><img src="Logo/excel.png" alt="MS-Excel"><span>MS-Excel</span></div>
-            <div class="tech-logo-item"><img src="Logo/MySQL.png" alt="SQL"><span> SQL</span></div>
-            <div class="tech-logo-item"><img src="Logo/tableau.png" alt="Tableau"><span>Tableau</span></div>
-          </div>
-          <div class="pc-links">
-            <a href="https://github.com/ArjunJadhav-data/Superstore-Dashboad-dataset" target="_blank" class="pc-link"><i class="fab fa-github"></i> Source Code</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card reveal-up" data-category="da">
-        <div class="pc-banner pc-banner-ml-5">
-          <i class="fas fa-utensils"></i>
-          <div class="pc-banner-glow"></div>
-        </div>
-        <div class="pc-body">
-          <div class="pc-tags">
-            <span class="pc-tag pc-tag-ml">Analytics</span>
-            <span class="pc-tag">Power BI</span>
-            <span class="pc-tag">SQL</span>
-          </div>
-          <h3>Zomato Restaurant Analysis</h3>
-          <p>Cleaned real-world restaurant data to analyze pricing and ratings. Developed <strong>Power BI dashboards</strong> with city-wise performance and cuisine distribution filters.</p>
-          <div class="tech-stack-with-logos">
-            <div class="tech-logo-item"><img src="Logo/MySQL.png" alt="Power BI"><span>SQL</span></div>
-            <div class="tech-logo-item"><img src="Logo/excel.png" alt="Excel"><span>Excel</span></div>
-            <div class="tech-logo-item"><img src="Logo/PowerBi.png" alt="Power BI"><span>Power BI</span></div>
-          </div>
-          <div class="pc-links">
-            <a href="https://github.com/ArjunJadhav-data/Zomato-Restaurant-Dataset" target="_blank" class="pc-link"><i class="fab fa-github"></i> Source Code</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-card reveal-up" data-category="da">
-        <div class="pc-banner" style="background: linear-gradient(45deg, #1e88e5, #0d47a1);">
-          <i class="fas fa-cloud-sun-rain"></i>
-          <div class="pc-banner-glow"></div>
-        </div>
-        <div class="pc-body">
-          <div class="pc-tags">
-            <span class="pc-tag pc-tag-ml">Analytics</span>
-            <span class="pc-tag">SQL</span>
-            <span class="pc-tag">Window Functions</span>
-          </div>
-          <h3>Maharashtra Weather Analysis</h3>
-          <p>Pure <strong>SQL deep-dive</strong> into Maharashtra's climate data — no Python, no BI tools. Used <strong>RANK, DENSE_RANK, ROW_NUMBER, LAG, and LEAD</strong> to rank cities, track day-over-day temperature shifts, and build running rainfall totals.</p>
-          <p>Performed data quality checks for duplicates and NULLs, deriving city-wise and time-based climate insights from raw weather records.</p>
-          <div class="tech-stack-with-logos">
-            <div class="tech-logo-item"><img src="Logo/MySQL.png" alt="SQL"><span>MySQL</span></div>
-          </div>
-          <div class="pc-links">
-            <a href="https://github.com/ArjunJadhav-data/Maharashtra-Weather-Status-Analysis-Using-SQL" target="_blank" class="pc-link"><i class="fab fa-github"></i> Source Code</a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <br>
-    <div class="projects-footer reveal-up">
-      <a href="https://github.com/ArjunJadhav-data?tab=repositories" target="_blank" class="btn btn-outline">
-        <i class="fab fa-github"></i> View All on GitHub
-      </a>
-    </div>
-  </div>
-</section>
-  <!-- ========== SKILLS ========== -->
-  <section id="skills" class="skills reveal-section">
-  <div class="container">
-    <div class="section-title">
-      <h2>Technical Skills</h2>
-    </div>
-    <div class="skills-grid">
-
-      <div class="skill-category reveal-up">
-        <div class="sc-header">
-          <div class="sc-icon"><i class="fas fa-chart-bar"></i></div>
-          <h3>Power BI</h3>
-        </div>
-        <div class="tech-stack-with-logos">
-          <div class="tech-logo-item"><i class="fas fa-calculator" aria-hidden="true"></i><span>DAX</span></div>
-          <div class="tech-logo-item"><img src="Logo/powerQuery.png" alt=""><span>Power Query</span></div>
-          <div class="tech-logo-item"><i class="fas fa-project-diagram" aria-hidden="true"></i><span>Data Modelling</span></div>
-          <div class="tech-logo-item"><img src="Logo/PowerBi.png" alt=""><span>Power BI Service</span></div>
-          <div class="tech-logo-item"><i class="fas fa-user-shield" aria-hidden="true"></i><span>Dynamic Row-Level Security</span></div>
-          <div class="tech-logo-item"><i class="fas fa-network-wired" aria-hidden="true"></i><span>Data Gateway</span></div>
-          <div class="tech-logo-item"><i class="fas fa-sync-alt" aria-hidden="true"></i><span>Incremental Refresh</span></div>
-        </div>
-      </div>
-
-      <div class="skill-category reveal-up">
-        <div class="sc-header">
-          <div class="sc-icon"><i class="fas fa-database"></i></div>
-          <h3>SQL</h3>
-        </div>
-        <div class="tech-stack-with-logos">
-          <div class="tech-logo-item"><img src="Logo/MySQL.png" alt=""><span>MySQL</span></div>
-          <div class="tech-logo-item"><i class="fas fa-database" aria-hidden="true"></i><span>PostgreSQL</span></div>
-          <div class="tech-logo-item"><i class="fas fa-link" aria-hidden="true"></i><span>Joins</span></div>
-          <div class="tech-logo-item"><i class="fas fa-layer-group" aria-hidden="true"></i><span>CTEs</span></div>
-          <div class="tech-logo-item"><i class="fas fa-table" aria-hidden="true"></i><span>Window Functions</span></div>
-          <div class="tech-logo-item"><i class="fas fa-code" aria-hidden="true"></i><span>Subqueries</span></div>
-        </div>
-      </div>
-
-      <div class="skill-category reveal-up">
-        <div class="sc-header">
-          <div class="sc-icon"><i class="fas fa-file-excel"></i></div>
-          <h3>Excel</h3>
-        </div>
-        <div class="tech-stack-with-logos">
-          <div class="tech-logo-item"><img src="Logo/excel.png" alt=""><span>Pivot Tables</span></div>
-          <div class="tech-logo-item"><i class="fas fa-search" aria-hidden="true"></i><span>XLOOKUP</span></div>
-          <div class="tech-logo-item"><i class="fas fa-cubes" aria-hidden="true"></i><span>Power Pivot</span></div>
-          <div class="tech-logo-item"><i class="fas fa-cogs" aria-hidden="true"></i><span>Macros</span></div>
-          <div class="tech-logo-item"><i class="fas fa-file-alt" aria-hidden="true"></i><span>MIS Reporting</span></div>
-        </div>
-      </div>
-
-      <div class="skill-category reveal-up">
-        <div class="sc-header">
-          <div class="sc-icon"><i class="fas fa-code"></i></div>
-          <h3>Python</h3>
-        </div>
-        <div class="tech-stack-with-logos">
-          <div class="tech-logo-item"><img src="Logo/pandas.png" alt=""><span>Pandas</span></div>
-          <div class="tech-logo-item"><i class="fas fa-square-root-alt" aria-hidden="true"></i><span>NumPy</span></div>
-          <div class="tech-logo-item"><i class="fas fa-broom" aria-hidden="true"></i><span>Data Cleaning</span></div>
-          <div class="tech-logo-item"><i class="fas fa-search-plus" aria-hidden="true"></i><span>Exploratory Data Analysis (EDA)</span></div>
-          <div class="tech-logo-item"><img src="Logo/Jupyter.png" alt=""><span>Jupyter Notebook</span></div>
-        </div>
-      </div>
-
-      <div class="skill-category reveal-up">
-        <div class="sc-header">
-          <div class="sc-icon"><i class="fas fa-chart-line"></i></div>
-          <h3>Statistics</h3>
-        </div>
-        <div class="tech-stack-with-logos">
-          <div class="tech-logo-item"><i class="fas fa-chart-pie" aria-hidden="true"></i><span>Descriptive Statistics</span></div>
-          <div class="tech-logo-item"><i class="fas fa-bullseye" aria-hidden="true"></i><span>Outlier Detection (IQR, Z-scores)</span></div>
-          <div class="tech-logo-item"><i class="fas fa-flask" aria-hidden="true"></i><span>Hypothesis Testing</span></div>
-          <div class="tech-logo-item"><i class="fas fa-balance-scale" aria-hidden="true"></i><span>A/B Testing</span></div>
-          <div class="tech-logo-item"><i class="fas fa-chart-line" aria-hidden="true"></i><span>Trend Analysis</span></div>
-        </div>
-      </div>
-
-      <div class="skill-category reveal-up">
-        <div class="sc-header">
-          <div class="sc-icon"><i class="fas fa-server"></i></div>
-          <h3>Data Engineering</h3>
-        </div>
-        <div class="tech-stack-with-logos">
-          <div class="tech-logo-item"><i class="fas fa-layer-group" aria-hidden="true"></i><span>Databricks</span></div>
-          <div class="tech-logo-item"><i class="fas fa-bolt" aria-hidden="true"></i><span>Apache Spark</span></div>
-          <div class="tech-logo-item"><i class="fas fa-fire" aria-hidden="true"></i><span>PySpark</span></div>
-          <div class="tech-logo-item"><i class="fas fa-water" aria-hidden="true"></i><span>Delta Lake</span></div>
-          <div class="tech-logo-item"><i class="fas fa-exchange-alt" aria-hidden="true"></i><span>ETL/ELT</span></div>
-          <div class="tech-logo-item"><i class="fas fa-warehouse" aria-hidden="true"></i><span>Data Warehousing</span></div>
-        </div>
-      </div>
-
-      <div class="skill-category reveal-up">
-        <div class="sc-header">
-          <div class="sc-icon"><i class="fas fa-tools"></i></div>
-          <h3>Other Tools</h3>
-        </div>
-        <div class="tech-stack-with-logos">
-          <div class="tech-logo-item"><img src="Logo/tableau.png" alt=""><span>Tableau</span></div>
-          <div class="tech-logo-item"><img src="Logo/Git.png" alt=""><span>Git</span></div>
-          <div class="tech-logo-item"><img src="Logo/github.png" alt=""><span>GitHub</span></div>
-          <div class="tech-logo-item"><img src="Logo/VS_Code.png" alt=""><span>VS Code</span></div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-  <!-- ========== CONTACT ========== -->
-  <section id="contact" class="contact reveal-section">
-    <div class="container">
-      <div class="section-title">
-        <!-- <span class="section-tag">05 — Connect</span> -->
-        <h2>Get In Touch</h2>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-info reveal-left">
-          <p class="contact-intro">      
-  <p>
-    I’m currently open to new opportunities in <strong>Data Analytics, Business Intelligence, and Cloud Infrastructure</strong>. 
-  </p>
-  <p>
-    Whether you need to turn raw data into insights or optimize your cloud environment — my inbox is always open!
-  </p>
-
-            <div class="contact-items">
-            <div class="ci-item">
-              <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
-              <div><h4>Location</h4><p>Katraj, Pune, Maharashtra 411046</p></div>
-            </div>
-            <div class="ci-item">
-              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
-              <div><h4>Email</h4><p>jadhavarjun9545@gmail.com</p></div>
-            </div>
-            <div class="ci-item">
-              <div class="ci-icon"><i class="fas fa-phone"></i></div>
-              <div><h4>Phone</h4><p>+91 7499487089</p></div>
-            </div>
-          </div>
-          <div class="contact-socials">
-            <a href="https://github.com/ArjunJadhav-data" target="_blank" class="cs-btn"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/jadhavarjun21/" target="_blank" class="cs-btn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="mailto:jadhavarjun9545@gmail.com" class="cs-btn"><i class="fas fa-envelope"></i></a>
-          </div>
-        </div>
-        <div class="contact-form-wrap reveal-right">
-          <form id="contactForm" class="contact-form">
-            <div class="form-row">
-              <div class="form-group">
-                <label>Your Name</label>
-                <input type="text" name="name" class="form-control" placeholder="Arjun Jadhav" required>
-              </div>
-              <div class="form-group">
-                <label>Your Email</label>
-                <input type="email" name="email" class="form-control" placeholder="hello@email.com" required>
-              </div>
-            </div>
-            <div class="form-group">
-              <label>Subject</label>
-              <input type="text" name="subject" class="form-control" placeholder="Project Inquiry">
-            </div>
-            <div class="form-group">
-              <label>Message</label>
-              <textarea name="message" class="form-control" rows="5" placeholder="Tell me about your project..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-full"><i class="fas fa-paper-plane"></i> Send Message</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== FOOTER ========== -->
-  <footer>
-    <div class="container">
-      <div class="footer-inner">
-        <div class="footer-brand">
-          <a href="#home" class="footer-logo">Arjun<span>Jadhav</span></a>
-          <p>Creating digital experiences that make a difference. Passionate about clean code and innovative solutions.</p>
-          <div class="footer-socials">
-  <a href="https://github.com/ArjunJadhav-data" target="_blank"><i class="fab fa-github"></i></a>
-  <a href="https://www.linkedin.com/in/jadhavarjun21/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-  
-  <a href="jadhavarjun9545@gmail.com"><i class="fas fa-envelope"></i></a>
 </div>
-        </div>
-        <div class="footer-nav">
-          <h4>Quick Links</h4>
-          <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-nav">
-  <h4>What I Do</h4>
-  <ul>
-    <li><a href="#projects">Data Analysis & Visualization</a></li>
-    <li><a href="#experience">MIS & Executive Reporting</a></li>
-    <li><a href="#projects">AWS ETL Data Pipelines</a></li>
-    <li><a href="#skills">SQL Query Optimization</a></li>
-    <li><a href="#skills">Power BI & Tableau Dashboards</a></li>
-    <li><a href="#experience">Business Intelligence Insights</a></li>
-  </ul>
-</div>
-      </div>
-      <div class="footer-bottom">
-        <p>© 2026 Made with <span class="heart">♥</span>Arjun Jadhav</p>
-        <a href="#home" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
-      </div>
-    </div>
-  </footer>
 
-  <script src="script.js"></script>
-</body>
-</html>
+---
+
+## ◈ END-TO-END DATA ARCHITECTURE
+
+The project follows a structured data workflow to convert ERP-generated business records into actionable insights.
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" bgcolor="#101828">
+
+**ERP SYSTEM**
+
+<sub>Raw Business Data</sub>
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center" bgcolor="#3776AB">
+
+**PYTHON**
+
+<sub>Data Extraction & Processing</sub>
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center" bgcolor="#306998">
+
+**PANDAS & NUMPY**
+
+<sub>Cleaning, Transformation & Analysis</sub>
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center" bgcolor="#4479A1">
+
+**MYSQL DATABASE**
+
+<sub>Structured Data Storage & SQL Queries</sub>
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center" bgcolor="#F2C811">
+
+**MICROSOFT POWER BI**
+
+<sub>Data Modeling, DAX & Visualization</sub>
+
+</td>
+</tr>
+<tr><td align="center">↓</td></tr>
+<tr>
+<td align="center" bgcolor="#087F8C">
+
+**BUSINESS INTELLIGENCE**
+
+<sub>Interactive Dashboards & Decision Support</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## ◈ DATA ENGINEERING & PROCESSING
+
+### 1. ERP DATA EXTRACTION
+
+- Extracting sales, inventory and order-related data from ERP.
+- Working with structured business transaction records.
+- Handling product, distributor and regional information.
+- Preparing ERP-generated datasets for further processing.
+
+### 2. PYTHON DATA PROCESSING
+
+- Python-based data processing and automation.
+- Data cleaning and preprocessing.
+- Handling missing and inconsistent records.
+- Data manipulation using Pandas.
+- Numerical operations and calculations using NumPy.
+- Preparing structured datasets for database integration.
+
+### 3. MYSQL DATABASE MANAGEMENT
+
+- Storing structured business datasets.
+- Database and table management.
+- SQL queries for data retrieval and analysis.
+- Filtering, sorting and aggregating business records.
+- Joins and relational data analysis.
+- Preparing datasets for reporting and visualization.
+
+### 4. POWER BI DEVELOPMENT
+
+- Connecting and preparing business datasets.
+- Data transformation using Power Query.
+- Data modeling and relationships.
+- DAX measures and calculated KPIs.
+- Interactive dashboard development.
+- Business performance monitoring.
+
+---
+
+## ◈ DASHBOARD PREVIEW
+
+---
+
+## ◈ BUSINESS ANALYTICS MODULES
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### SALES INTELLIGENCE
+
+- Overall sales performance
+- Top 25 products by sales
+- Top 10 distributors
+- Product-wise sales comparison
+- Zone-wise sales contribution
+
+</td>
+<td width="50%" valign="top">
+
+### INVENTORY INTELLIGENCE
+
+- Out-of-stock values
+- Product-wise stock analysis
+- Pending quantity monitoring
+- Inventory gap identification
+- Demand visibility
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### PRODUCT PROJECTION
+
+- Top 10 projected products
+- Projected quantities
+- Projection vs. order analysis
+- High-demand product identification
+
+</td>
+<td width="50%" valign="top">
+
+### ORDER MANAGEMENT
+
+- Pending order value
+- Product-wise pending orders
+- Order-level tracking
+- Order date monitoring
+- Dispatch visibility
+
+</td>
+</tr>
+</table>
+
+---
+
+## ◈ KEY PERFORMANCE INDICATORS
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/01-SALES-00BFA6?style=for-the-badge"/>
+
+**Sales Amount**
+
+<sub>Overall sales monitoring</sub>
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/02-PROJECTION-4385F5?style=for-the-badge"/>
+
+**Projection Amount**
+
+<sub>Projected business value</sub>
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/03-STOCK-9B72CF?style=for-the-badge"/>
+
+**Out-of-Stock**
+
+<sub>Inventory gaps</sub>
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+<img src="https://img.shields.io/badge/04-DISPATCH-E69A37?style=for-the-badge"/>
+
+**Pending Dispatch**
+
+<sub>Outstanding dispatch value</sub>
+
+</td>
+<td align="center">
+
+<img src="https://img.shields.io/badge/05-ORDERS-4385F5?style=for-the-badge"/>
+
+**Total Orders**
+
+<sub>Order quantity monitoring</sub>
+
+</td>
+<td align="center">
+
+<img src="https://img.shields.io/badge/06-QUANTITY-00BFA6?style=for-the-badge"/>
+
+**Pending Quantity**
+
+<sub>Outstanding quantities</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## ◈ TECHNOLOGY STACK
+
+<div align="center">
+
+### PROGRAMMING & DATA PROCESSING
+
+<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+
+### DATABASE MANAGEMENT
+
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-Database%20Queries-4479A1?style=for-the-badge"/>
+
+### BUSINESS INTELLIGENCE
+
+<img src="https://skillicons.dev/icons?i=powerbi&theme=dark"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Microsoft-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Power-Query-2878C8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DAX-Analytics-7952B3?style=for-the-badge"/>
+
+### BUSINESS DATA SOURCE
+
+<img src="https://img.shields.io/badge/ERP-Enterprise%20Resource%20Planning-101828?style=for-the-badge"/>
+
+</div>
+
+### TECHNOLOGY APPLICATION
+
+| Technology | Application |
+|---|---|
+| ERP System | Business Data Extraction |
+| Python | Data Processing & Automation |
+| Pandas | Data Cleaning & Manipulation |
+| NumPy | Numerical Analysis & Computation |
+| MySQL | Database Management & SQL Queries |
+| Power Query | Data Transformation |
+| DAX | Business Calculations & KPI Measures |
+| Power BI | Dashboard Development |
+| Data Modeling | Relationships & Analytical Structure |
+
+---
+
+## ◈ BUSINESS VALUE
+
+- Improved visibility into sales and inventory performance.
+- Identification of top-performing products and distributors.
+- Monitoring of regional sales contributions.
+- Analysis of product projections and order quantities.
+- Identification of potential inventory shortages.
+- Tracking of pending orders and dispatch requirements.
+- Structured data processing for business reporting.
+- Better business performance visibility through interactive dashboards.
+
+---
+
+## ◈ SKILLS DEMONSTRATED
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/PYTHON-DATA%20PROCESSING-3776AB?style=flat-square"/>
+<img src="https://img.shields.io/badge/PANDAS-DATA%20MANIPULATION-150458?style=flat-square"/>
+<img src="https://img.shields.io/badge/NUMPY-NUMERICAL%20ANALYSIS-013243?style=flat-square"/>
+<img src="https://img.shields.io/badge/MYSQL-DATABASE%20MANAGEMENT-4479A1?style=flat-square"/>
+<img src="https://img.shields.io/badge/ERP-DATA%20INTEGRATION-101828?style=flat-square"/>
+<img src="https://img.shields.io/badge/POWER%20BI-DASHBOARD%20DEVELOPMENT-F2C811?style=flat-square"/>
+<img src="https://img.shields.io/badge/SQL-DATA%20ANALYSIS-4385F5?style=flat-square"/>
+<img src="https://img.shields.io/badge/DAX-KPI%20DEVELOPMENT-7952B3?style=flat-square"/>
+<img src="https://img.shields.io/badge/ETL-DATA%20TRANSFORMATION-00BFA6?style=flat-square"/>
+<img src="https://img.shields.io/badge/BUSINESS-INTELLIGENCE-E69A37?style=flat-square"/>
+
+</div>
+
+---
+
+## ◈ PROJECT STRUCTURE
+
+```text
+FMCG-Sales-Inventory-Analytics-PowerBI/
+│
+├── ERP_Data/
+│   └── Raw_Business_Data/
+│
+├── Python/
+│   ├── data_extraction.py
+│   ├── data_cleaning.py
+│   ├── data_transformation.py
+│   └── data_processing.py
+│
+├── Database/
+│   ├── database_schema.sql
+│   └── analysis_queries.sql
+│
+├── Dashboard/
+│   └── FMCG_Dashboard.pbix
+│
+├── screenshots/
+│   ├── sales-dashboard.png
+│   ├── regional-dashboard.png
+│   ├── inventory-dashboard.png
+│   └── order-dashboard.png
+│
+├── Documentation/
+│   └── Project_Overview.pdf
+│
+└── README.md
+```
+
+---
+
+## ◈ DATA PRIVACY
+
+This project is presented for professional portfolio and learning purposes.
+
+- Company-identifying information is not disclosed.
+- Confidential business information is not intended for public distribution.
+- Publicly shared datasets and screenshots should be appropriately anonymized and authorized.
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1000&color=00BFA6&center=true&vCenter=true&width=650&lines=ARJUN+JADHAV;DATA+ANALYST+%7C+POWER+BI+DEVELOPER;ERP+%7C+PYTHON+%7C+MYSQL+%7C+POWER+BI;Turning+Data+Into+Insights" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFA6,50:087F8C,100:101828&height=110&section=footer" width="100%"/>
+
+</div>
